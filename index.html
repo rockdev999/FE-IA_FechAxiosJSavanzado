@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consumo de APIs - Rick & Morty</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Incluyendo axios para poderlo utilizar -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Información de Personajes de Rick & Morty</h1>
+    
+    <div class="buttons">
+      <button id="fetch-btn" class="btn btn-fetch">Obtener con Fetch</button>
+      <button id="axios-btn" class="btn btn-axios">Obtener con Axios</button>
+      <button id="clear-btn" class="btn btn-clear">Limpiar</button>
+    </div>
+    
+    <div id="loading" class="loading" style="display: none;">
+      Cargando personajes...
+    </div>
+    
+    <div id="data-container" class="data-container"></div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
